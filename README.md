@@ -2,146 +2,167 @@
 
 # 📊 Data Intelligence Dashboard
 
-### Excel-Based Sales, Customer & Product Analytics
+### Turning Excel Data into Business Insights
 
-A formula-driven Excel analytics project that transforms transaction-level sales data into business insights through customer, product, regional, and revenue analysis.
+**An Excel-based analytics project for exploring sales, customers, products, and regional performance.**
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-Data_Analytics-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Project](https://img.shields.io/badge/Project-Data_Intelligence-2563EB?style=for-the-badge)
-![Dataset](https://img.shields.io/badge/Records-250-7C3AED?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-2563EB?style=for-the-badge)
+![Transactions](https://img.shields.io/badge/Transactions-250-7C3AED?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📌 Project Overview
+## 📑 Contents
 
-**Data Intelligence Dashboard** is an Excel-based business intelligence and data analysis project built around customer transaction data from **April 2024 to April 2025**.
+- [About the Project](#-about-the-project)
+- [Dashboard Preview](#-dashboard-preview)
+- [Workbook Structure](#-workbook-structure)
+- [Dataset Overview](#-dataset-overview)
+- [Key Insights](#-key-insights)
+- [Analysis & Excel Techniques](#-analysis--excel-techniques)
+- [How to Use](#-how-to-use)
+- [Repository Structure](#-repository-structure)
+- [Project Objective](#-project-objective)
 
-The workbook provides an executive dashboard and supporting analysis sheets to explore sales performance, customer value, product performance, regional revenue, and monthly trends. It also includes what-if scenario modelling and a linear regression section.
+---
 
-## 📂 Workbook Structure
+## 🚀 About the Project
 
-| Worksheet | Description |
+**Data Intelligence Dashboard** is a Microsoft Excel business intelligence project built to turn transaction-level data into meaningful business information.
+
+The workbook explores sales performance, customer purchasing behaviour, product contribution, regional performance, and revenue trends. It combines an executive dashboard with detailed analysis sheets, visualizations, and what-if/regression work.
+
+## 📸 Dashboard Preview
+
+> Add screenshots captured from the actual Excel workbook to the `Images` folder. The image links below use the existing folder name `Images` (capital **I**) in your GitHub repository.
+
+<div align="center">
+
+### Executive Dashboard
+
+<img src="Images/dashboard.png" alt="Data Intelligence Dashboard" width="95%">
+
+</div>
+
+### Analysis Screenshots
+
+| Customer Analysis | Product Analysis |
+|:---:|:---:|
+| <img src="Images/customer-analysis.png" alt="Customer Analysis" width="100%"> | <img src="Images/product-analysis.png" alt="Product Analysis" width="100%"> |
+
+<div align="center">
+
+### Regional Analysis & Visualizations
+
+<img src="Images/regional-analysis.png" alt="Regional Analysis" width="85%">
+
+<img src="Images/visualizations.png" alt="Excel Visualizations" width="85%">
+
+</div>
+
+*Only add the screenshot files that you actually upload. The Final Report is text-based, so a separate screenshot is not required.*
+
+## 🗂️ Workbook Structure
+
+| Worksheet | What it contains |
 |---|---|
-| `Dashboard` | Executive overview with key performance indicators and visual summaries |
-| `Final Report` | Business insights and recommended actions |
-| `Raw_data` | Transaction-level source data and calculated/helper fields |
+| `Dashboard` | Executive-level summary and visual overview |
+| `Final Report` | Written business findings and recommendations |
+| `Raw_data` | Transaction-level source data |
 | `Analysis` | Overall transaction and revenue metrics |
-| `Customer_analysis` | Customer spending, transaction count, units, average order and value tiers |
+| `Customer_analysis` | Customer spending, transaction count, units, average order value and value tiers |
 | `Product_Analysis` | Product and category performance |
 | `Regional_Analysis` | Revenue, transactions, units and revenue share by region |
-| `What-If & Regression` | Scenario modelling, Goal Seek guidance and linear regression metrics |
-| `Visualizations` | Collection of charts and visual summaries |
+| `What-If & Regression` | Scenario modelling, Goal Seek guidance and regression metrics |
+| `Visualizations` | Charts and visual summaries |
 
-## 📈 Dataset at a Glance
+## 📊 Dataset Overview
 
 The workbook's report describes the dataset as follows:
 
 | Metric | Value |
 |---|---:|
-| Transactions | 250 |
-| Unique customers | 50 |
-| Products | 10 |
-| Regions | 5 |
-| Date range | 11 Apr 2024 – 11 Apr 2025 |
-| Total recorded revenue | $229,192.47 |
-| Average transaction value | $916.77 |
+| Transactions | **250** |
+| Unique customers | **50** |
+| Products | **10** |
+| Regions | **5** |
+| Date range | **11 Apr 2024 – 11 Apr 2025** |
+| Total recorded revenue | **$229,192.47** |
+| Average transaction value | **$916.77** |
 
-The raw-data sheet contains transaction details such as transaction ID, date, customer, product, category, quantity, unit price, payment method, region, customer segment, total amount, and additional calculated fields.
+The raw data includes transaction IDs, dates, customer and product details, categories, quantities, unit prices, payment methods, regions, customer segments, and calculated values.
 
-## 💡 Key Business Insights
+## 🔍 Key Insights
 
-The `Final Report` worksheet highlights these findings from the supplied dataset:
+The `Final Report` worksheet highlights the following findings:
 
-- **Top customer:** Mark Carter (CUST025), with recorded spend of **$15,659.65**.
-- **Top product by revenue:** Laptop, generating **$67,499.25**.
-- **Most frequent product:** Bookshelf, with **35 transaction records**.
-- **Leading region:** East, with **$59,288.39** in revenue (25.9% of total).
-- **Category revenue:** Electronics — **$171,756.05**; Furniture — **$49,097.68**; Appliances — **$8,338.74**.
+- 🏆 **Top customer:** Mark Carter (CUST025) — **$15,659.65** recorded spend.
+- 💻 **Top product by revenue:** Laptop — **$67,499.25**.
+- 📦 **Most frequent product:** Bookshelf — **35 transaction records**.
+- 🌏 **Leading region:** East — **$59,288.39** in revenue (25.9%).
+- 🧾 **Category revenue:**
+  - Electronics — **$171,756.05**
+  - Furniture — **$49,097.68**
+  - Appliances — **$8,338.74**
 
-These are descriptive findings from this workbook's dataset, not forecasts or guarantees of future performance.
+These are findings from the workbook's dataset and should be interpreted within its sample data.
 
-## 🧮 Excel Skills & Functions Used
+## 🧠 Analysis & Excel Techniques
 
-The workbook uses formula-driven analysis, including:
+The workbook demonstrates formula-based analysis and reporting using:
 
-- `SUM` and `AVERAGE` for revenue and average-value calculations
-- `COUNTA` and `COUNTIF` for transaction and customer counts
-- `SUMIF` for customer, product, category and regional aggregation
-- `IF` and `IFERROR` for conditional calculations
-- `LEFT`, `MID` and `FIND` for text extraction
-- `INDEX`, `MATCH` and `LARGE` for ranking/lookups
-- `SUMPRODUCT` and `COUNTIF` for distinct-customer calculations
-- Regression metrics including slope, intercept, R-squared and correlation
-- What-If Analysis and Goal Seek workflow
+- **Aggregation:** `SUM`, `AVERAGE`, `SUMIF`
+- **Counting:** `COUNTA`, `COUNTIF`
+- **Logic & error handling:** `IF`, `IFERROR`
+- **Text functions:** `LEFT`, `MID`, `FIND`
+- **Lookup & ranking:** `INDEX`, `MATCH`, `LARGE`
+- **Advanced calculations:** `SUMPRODUCT`
+- **Statistical analysis:** slope, intercept, R-squared and correlation
+- **Scenario analysis:** Base Case, Optimistic and Conservative scenarios
+- **What-If Analysis:** Goal Seek workflow
 
-## 📊 Analysis Areas
-
-### 1. Sales & Transaction Analysis
-Summarizes total revenue, transaction count, units sold and average transaction value.
-
-### 2. Customer Analysis
-Compares customer spending and purchase activity, calculates average order value, and assigns High, Medium or Standard value tiers.
-
-### 3. Product & Category Analysis
-Evaluates product revenue, units sold, transaction frequency and category contribution.
-
-### 4. Regional Analysis
-Compares five regions using revenue, transaction count, units sold, average order value and revenue share.
-
-### 5. What-If & Regression
-Includes Base Case, Optimistic and Conservative revenue scenarios, a Goal Seek walkthrough, and monthly revenue regression metrics.
-
-## 🛠️ How to Use
+## 🧭 How to Use
 
 1. Download or clone this repository.
 2. Open `Data Intelligence Dashboard.xlsx` in Microsoft Excel.
-3. Enable editing if Excel opens the workbook in Protected View.
-4. Allow formulas to recalculate. If required, use **Formulas → Calculate Now**.
-5. Start with the `Dashboard` and `Final Report` sheets.
-6. Explore the analysis worksheets for detailed customer, product and regional breakdowns.
+3. If the workbook opens in Protected View, select **Enable Editing** if you trust the file.
+4. Allow Excel to calculate formulas. If needed, select **Formulas → Calculate Now**.
+5. Begin with the `Dashboard` and `Final Report` worksheets.
+6. Explore the remaining sheets for detailed customer, product, regional, and scenario analysis.
 
-> **Note:** Microsoft Excel is recommended for viewing and recalculating the workbook's formulas and charts. Some formula results may display differently in other spreadsheet applications.
+> **Compatibility:** Microsoft Excel is recommended for viewing the workbook and recalculating its formulas and charts. Results may vary in other spreadsheet applications.
 
-## 🖼️ Screenshots
-
-Add screenshots from the actual workbook to your GitHub repository and update the paths below.
-
-| Executive Dashboard | Final Business Report |
-|---|---|
-| `![Dashboard](Images/dashboard.png)` | `![Final Report](Images/final-report.png)` |
-
-Suggested repository structure:
+## 📁 Repository Structure
 
 ```text
 Data-Intelligence-Dashboard/
 │
 ├── Data Intelligence Dashboard.xlsx
 ├── README.md
-└── images/
+│
+└── Images/
     ├── dashboard.png
-    ├── final-report.png
     ├── customer-analysis.png
-    └── product-regional-analysis.png
+    ├── product-analysis.png
+    ├── regional-analysis.png
+    └── visualizations.png
 ```
 
-## 🎯 Project Purpose
+Make sure the image filenames and capitalization match the paths used in this README. GitHub paths are case-sensitive.
 
-This project demonstrates how Microsoft Excel can be used for structured data analysis, formula-based reporting, business performance monitoring, and communicating insights through dashboards and visualizations.
+## 🎯 Project Objective
 
-## 👤 Author
-
-**Your Name**
-
-Add your GitHub profile or contact details here.
+The objective of this project is to demonstrate how Microsoft Excel can support data cleaning, formula-driven analysis, performance tracking, scenario modelling, and clear communication of business insights.
 
 ---
 
 <div align="center">
 
-**If you find this project useful, consider giving the repository a ⭐**
+**⭐ If you find this project useful, consider starring the repository.**
 
-Made with Microsoft Excel
+*Built with Microsoft Excel · Data Analysis · Business Intelligence*
 
 </div>
