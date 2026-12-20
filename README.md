@@ -112,10 +112,6 @@ Add screenshots from the actual workbook to your GitHub repository and update th
 |---|---|
 | `![Dashboard](images/dashboard.png)` | `![Final Report](images/final-report.png)` |
 
-| Customer Analysis | Product & Regional Analysis |
-|---|---|
-| `![Customer Analysis](images/customer-analysis.png)` | `![Product and Regional Analysis](images/product-regional-analysis.png)` |
-
 Suggested repository structure:
 
 ```text
