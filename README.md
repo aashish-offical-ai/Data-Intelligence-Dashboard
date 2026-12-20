@@ -110,7 +110,7 @@ Add screenshots from the actual workbook to your GitHub repository and update th
 
 | Executive Dashboard | Final Business Report |
 |---|---|
-| `![Dashboard](images/dashboard.png)` | `![Final Report](images/final-report.png)` |
+| `![Dashboard](Images/dashboard.png)` | `![Final Report](Images/final-report.png)` |
 
 Suggested repository structure:
 
